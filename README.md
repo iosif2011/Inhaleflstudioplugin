@@ -1,6 +1,26 @@
 # INHALE
 
-Records your vocal and turns it into a reverse-reverb riser. Vibecoded.
+Records your vocal and turns it into a reverse-reverb riser. Vibecoded!!!!.
+
+
+
+
+
+
+https://github.com/user-attachments/assets/31a36bde-fa31-47b8-bd83-d9574cad0f02
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## How to Use
 
